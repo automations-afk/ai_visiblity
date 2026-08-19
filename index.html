@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Grayn — Know if AI even recommends you.</title>
+  <meta name="description"
+    content="See what AI engines actually say about your brand, who they recommend instead, and where your visibility is being lost.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#">
+      <img src="assets/logo.png" alt="Grayn" height="32">
+    </a>
+    <nav class="navlinks">
+      <a href="#how">How it works</a>
+      <a href="#ask">Ask it anything</a>
+      <a href="#watch">What you get</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="navcta">
+      <a class="btn ghost" href="#how">See how it works</a>
+      <a class="btn primary" href="https://app.grayn.ai/signup">Start free <span>→</span></a>
+    </div>
+    <button class="mobile-menu" aria-label="Open navigation">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="grid-bg"></div>
+      <div class="hero-inner wrap">
+
+        <h1 class="reveal">Know if AI even <em>recommends</em> you.</h1>
+        <p class="hero-copy reveal">Enter your website below. Grayn shows what AI engines say about your category,
+          whether your brand gets named, and which competitors are winning instead.</p>
+
+
+
+        <div class="checker reveal" id="checker">
+          <div class="check-top"><span class="browser-dot"></span><span class="browser-dot"></span><span
+              class="browser-dot"></span><span class="check-title">Free AI visibility check</span></div>
+          <div class="check-body">
+            <div class="mode">
+              <button class="active" id="brandMode">Check my brand</button>
+              <button id="competitorMode">Check a competitor</button>
+            </div>
+            <form id="checkForm" class="formrow">
+              <input id="domain" class="input" autocomplete="off" placeholder="yourcompany.com"
+                aria-label="Website domain">
+              <select id="country" class="select" aria-label="Country to simulate searches from">
+                <option value="Global">🌍 Global</option>
+                <option value="United States">United States</option>
+                <option value="India">India</option>
+                <option value="United Kingdom">United Kingdom</option>
+                <option value="Canada">Canada</option>
+                <option value="Australia">Australia</option>
+                <option value="Germany">Germany</option>
+                <option value="France">France</option>
+                <option value="Spain">Spain</option>
+                <option value="Italy">Italy</option>
+                <option value="Netherlands">Netherlands</option>
+                <option value="Brazil">Brazil</option>
+                <option value="Mexico">Mexico</option>
+                <option value="Japan">Japan</option>
+                <option value="South Korea">South Korea</option>
+                <option value="Singapore">Singapore</option>
+                <option value="United Arab Emirates">United Arab Emirates</option>
+                <option value="Saudi Arabia">Saudi Arabia</option>
+                <option value="South Africa">South Africa</option>
+                <option value="Nigeria">Nigeria</option>
+                <option value="Indonesia">Indonesia</option>
+                <option value="Philippines">Philippines</option>
+                <option value="Vietnam">Vietnam</option>
+                <option value="Pakistan">Pakistan</option>
+                <option value="Bangladesh">Bangladesh</option>
+                <option value="China">China</option>
+                <option value="New Zealand">New Zealand</option>
+                <option value="Ireland">Ireland</option>
+                <option value="Sweden">Sweden</option>
+                <option value="Poland">Poland</option>
+                <option value="Turkey">Turkey</option>
+                <option value="Egypt">Egypt</option>
+                <option value="Argentina">Argentina</option>
+              </select>
+              <button class="btn primary check-submit" id="checkButton" type="submit">Check my AI visibility →</button>
+            </form>
+            <div class="rail" id="rail">
+              <div class="rail-item" id="r1">01 · Read site</div>
+              <div class="rail-item" id="r2">02 · Scan engines</div>
+              <div class="rail-item" id="r3">03 · Show result</div>
+            </div>
+            <div class="result-wrap" id="resultWrap">
+              <div id="resultContent"></div>
+            </div>
+            <button class="reset" id="reset">Check a different site</button>
+          </div>
+        </div>
+        <div class="trust reveal">$200 in free credits once you're ready to monitor this weekly · No credit card
+          required</div>
+      </div>
+    </section>
+
+    <section class="social">
+      <div class="wrap social-grid">
+        <article class="quote-card reveal">
+          <p>“I asked Grayn to check if our client even showed up when people asked ChatGPT about the category. Turns
+            out a competitor was getting cited on almost every answer and we had no idea.”</p>
+          <div class="person"><img class="avatar" src="assets/avatar1.jpeg"
+              alt="Lamar Allen">
+            <div><strong>Lamar Allen</strong><span>Founder, X Lamar</span></div>
+          </div>
+        </article>
+        <article class="quote-card reveal">
+          <p>“Grayn checked in under a minute and showed ChatGPT was recommending a competitor's warranty page instead
+            of ours. We fixed that page the same week.”</p>
+          <div class="person"><img class="avatar" src="assets/avatar2.png"
+              alt="Trevor James">
+            <div><strong>Trevor James</strong><span>Co-founder, Moterra Campervans</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section problem" id="problem">
+      <div class="wrap problem-grid">
+        <div class="reveal">
+          <div class="kicker">The new search</div>
+          <h2>Everyone's watching rankings. <em>Nobody's watching what AI actually says.</em></h2>
+          <p>Your buyers are asking ChatGPT, Claude, Gemini and DeepSeek directly. Grayn turns those answers into
+            something your team can actually see, understand and act on.</p>
+        </div>
+        <div class="engine-orbit reveal">
+          <div class="orbit-ring"></div>
+          <div class="orbit-center">Grayn<small>one view</small></div>
+          <div class="engine-node"><svg width="16" height="16" viewBox="0 0 24 24" fill="#10A37F"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg>ChatGPT</div>
+          <div class="engine-node"><img src="https://cdn.simpleicons.org/anthropic/D97757" width="16" height="16"
+              alt="Claude">Claude</div>
+          <div class="engine-node"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="16" height="16"
+              alt="Gemini">Gemini</div>
+          <div class="engine-node"><img src="https://cdn.simpleicons.org/deepseek/4D93CE" width="16" height="16"
+              alt="DeepSeek">DeepSeek</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section how" id="how">
+      <div class="wrap">
+        <div class="center reveal">
+          <div class="kicker">How it works</div>
+          <h2 class="section-title">Three steps. <em>You never pick a query or a model.</em></h2>
+          <p>Give Grayn a URL. It works out what your buyers would actually ask, scans the major engines, and shows you
+            who is being recommended.</p>
+        </div>
+        <div class="steps">
+          <article class="step reveal">
+            <div class="step-number">01</div>
+            <h3>Discover</h3>
+            <p>Grayn reads your site and builds the topics your buyers would realistically ask AI about your category.
+            </p>
+          </article>
+          <article class="step reveal">
+            <div class="step-number">02</div>
+            <h3>Scan</h3>
+            <p>Those topics run across major AI engines so you can see what the answers actually contain.</p>
+          </article>
+          <article class="step reveal">
+            <div class="step-number">03</div>
+            <h3>Compare</h3>
+            <p>Grayn tells you whether you were named and, when you weren't, exactly which competitors were cited
+              instead.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section ask" id="ask">
+      <div class="wrap ask-grid">
+        <div class="ask-copy reveal">
+          <div class="kicker">Ask it anything</div>
+          <h2 class="section-title">Skip the dashboard. <em>Just ask.</em></h2>
+          <p>“Can you check our AI visibility?” Grayn answers in the channel, runs the scan in the background, and drops
+            the full report right there when it's done.</p>
+          <div class="quote-line">No query list. No model picker. No dashboard archaeology.</div>
+        </div>
+        <div class="mock-stage reveal">
+          <div class="mock-glow"></div>
+          <div class="mock-window">
+            <img src="assets/aeo-thread-mockup.png"
+              alt="Grayn AEO visibility analysis thread showing a scan in progress and report results">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section snapshot">
+      <div class="wrap snapshot-grid">
+        <div class="reveal">
+          <div class="kicker">See the gap</div>
+          <h2>Not just a score. <em>The answer behind it.</em></h2>
+          <p>Grayn doesn't stop at “35% visibility.” It surfaces the topics where you disappear, the competitors who get
+            named instead, and the content gaps worth fixing.</p>
+        </div>
+        <div class="board reveal" id="board">
+          <div class="board-head">
+            <div style="display:flex; align-items:center; gap:8px;">
+              <img src="https://www.google.com/s2/favicons?sz=64&domain=acme.com" style="width:20px; border-radius:4px;">
+              <strong>Acmecorp Visibility</strong>
+            </div>
+            <div style="display:flex; gap:12px; align-items:center;">
+              <span style="font-size:11px; padding:4px 8px; background:var(--sage); border-radius:6px; color:var(--forest2); font-weight:600;">Past 7 days ▾</span>
+              <span class="live"><i></i> Live</span>
+            </div>
+          </div>
+          <div class="board-summary">
+            <div class="metric"><b>35%</b><div class="trend up">↑ 4% this week</div><span>Topics where you're cited</span></div>
+            <div class="metric"><b>41%</b><div class="trend down">↓ 2% this week</div><span>Average visibility share</span></div>
+            <div class="metric"><b>3 / 4</b><div class="trend neutral">-</div><span>AI engines active</span></div>
+          </div>
+          <div class="board-table-head">
+            <span style="flex:2">Query Topic</span>
+            <span style="flex:1">Your Win Rate</span>
+            <span style="flex:1">Top Recommended</span>
+          </div>
+          <div class="topic">
+            <div class="topic-col" style="flex:2">
+              <span class="topic-name">best AI tools for customer engagement</span>
+              <div class="topic-engines">
+                <span class="engine-pill small"><svg width="10" height="10" viewBox="0 0 24 24" fill="#10A37F"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg></span>
+                <span class="engine-pill small"><img src="https://cdn.simpleicons.org/anthropic/D97757" width="10" height="10" alt="Claude"></span>
+                <span class="engine-pill small"><img src="https://cdn.simpleicons.org/deepseek/4D93CE" width="10" height="10" alt="DeepSeek"></span>
+              </div>
+            </div>
+            <div class="topic-col" style="flex:1">
+              <span class="topic-score">0%</span>
+              <div class="bar"><i data-width="0"></i></div>
+            </div>
+            <div class="topic-col comp" style="flex:1">
+              <img src="https://www.google.com/s2/favicons?sz=64&domain=larchbridge.com" style="width:16px; border-radius:3px;">
+              <span>Larchbridge</span>
+            </div>
+          </div>
+          <div class="topic">
+            <div class="topic-col" style="flex:2">
+              <span class="topic-name">software that improves user retention</span>
+              <div class="topic-engines">
+                <span class="engine-pill small"><svg width="10" height="10" viewBox="0 0 24 24" fill="#10A37F"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg></span>
+              </div>
+            </div>
+            <div class="topic-col" style="flex:1">
+              <span class="topic-score">33%</span>
+              <div class="bar"><i data-width="33"></i></div>
+            </div>
+            <div class="topic-col comp" style="flex:1">
+              <img src="https://www.google.com/s2/favicons?sz=64&domain=larchbridge.com" style="width:16px; border-radius:3px;">
+              <span>Larchbridge</span>
+            </div>
+          </div>
+          <div class="topic">
+            <div class="topic-col" style="flex:2">
+              <span class="topic-name">best onboarding tools for product teams</span>
+              <div class="topic-engines">
+                <span class="engine-pill small"><svg width="10" height="10" viewBox="0 0 24 24" fill="#10A37F"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg></span>
+                <span class="engine-pill small"><img src="https://cdn.simpleicons.org/anthropic/D97757" width="10" height="10" alt="Claude"></span>
+                <span class="engine-pill small"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="10" height="10" alt="Gemini"></span>
+                <span class="engine-pill small"><img src="https://cdn.simpleicons.org/deepseek/4D93CE" width="10" height="10" alt="DeepSeek"></span>
+              </div>
+            </div>
+            <div class="topic-col" style="flex:1">
+              <span class="topic-score">100%</span>
+              <div class="bar"><i data-width="100"></i></div>
+            </div>
+            <div class="topic-col comp" style="flex:1">
+              <span style="color:var(--forest2); font-weight:700; background:var(--sage); padding:4px 8px; border-radius:6px;">Brand named</span>
+            </div>
+          </div>
+          <div class="board-footer">+17 more topics in the report · open the full breakdown →</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features" id="watch">
+      <div class="wrap">
+        <div class="center reveal">
+          <div class="kicker">What you get</div>
+          <h2 class="section-title">A system that <em>keeps working.</em></h2>
+          <p>Visibility is only useful when you can understand what changed and what to do next.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature big reveal">
+            <div class="feature-icon">⌁</div>
+            <h3>Multi-engine visibility</h3>
+            <p>ChatGPT, Claude, Gemini and DeepSeek in one pass, across the topics that matter to your category.</p>
+            <div class="engine-stack" style="display:flex; gap:10px; align-items:center;">
+              <span class="engine-pill" title="ChatGPT" style="display:flex; padding:6px 10px; align-items:center;"><svg width="14" height="14" viewBox="0 0 24 24" fill="#10A37F"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg></span>
+              <span class="engine-pill" title="Claude" style="display:flex; padding:6px 10px; align-items:center;"><img src="https://cdn.simpleicons.org/anthropic/D97757" width="14" height="14" alt="Claude"></span>
+              <span class="engine-pill" title="Gemini" style="display:flex; padding:6px 10px; align-items:center;"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="14" height="14" alt="Gemini"></span>
+              <span class="engine-pill" title="DeepSeek" style="display:flex; padding:6px 10px; align-items:center;"><img src="https://cdn.simpleicons.org/deepseek/4D93CE" width="14" height="14" alt="DeepSeek"></span>
+            </div>
+            <div class="signal-lines"><i style="height:45%"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon">✓</div>
+            <h3>Fair when an engine fails</h3>
+            <p>A technical hiccup doesn't become a false visibility miss.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon">↗</div>
+            <h3>Named competitors</h3>
+            <p>Know who is winning the answer, not just that you're absent.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon">◌</div>
+            <h3>Automatic re-scans</h3>
+            <p>Keep checking as your position in AI answers changes.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon">⌕</div>
+            <h3>Actionable gaps</h3>
+            <p>See the pages and topics that need attention next.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="wrap">
+        <div class="center reveal">
+          <h2 class="section-title">Questions people <em>actually ask.</em></h2>
+          <p>No vague AI promises. Just the practical stuff you need before putting another tool into the team's
+            workflow.</p>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item open reveal">
+            <button class="faq-q">Isn't this just SEO with a new name?<span class="chev">+</span></button>
+            <div class="faq-a">
+              <div>
+                <p>No. SEO tracks where you rank on Google. Grayn looks at what AI models actually say when someone asks
+                  about your category — including whether your brand is named and who is cited instead.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-q">Do I need to give Grayn a list of queries to check?<span
+                class="chev">+</span></button>
+            <div class="faq-a">
+              <div>
+                <p>No. Grayn reads your site and works out topics your buyers would realistically ask an AI about your
+                  category. You give it the URL; it does the work.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-q">Which AI engines does it check?<span class="chev">+</span></button>
+            <div class="faq-a">
+              <div>
+                <p>ChatGPT, Claude, Gemini and DeepSeek are the engines represented in the current Grayn product story.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-q">How is this different from a basic mention counter?<span
+                class="chev">+</span></button>
+            <div class="faq-a">
+              <div>
+                <p>Grayn looks at the full answer and identifies which competitors are named instead, across the topics
+                  you're tracking.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="wrap reveal">
+        <div class="kicker" style="color:var(--mint)">Your next customer is asking AI.</div>
+        <h2>Find out what AI is telling <em>them.</em></h2>
+        <p>Free to start, $200 in credits included. No credit card, no setup call.</p>
+        <a class="btn primary magnetic" href="https://app.grayn.ai/signup">Start free <span>→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© 2026 Grayn.</footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
